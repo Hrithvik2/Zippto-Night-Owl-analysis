@@ -1,0 +1,6 @@
+scenario,assumption,night_orders,cm_before_store,store_cost,contribution_margin,cm_per_order,cm_per_week
+A. As run (half the users on free delivery),Observed 8 weeks.,29343.0,1429286.5703999994,2060800.0,-631513.4296000006,-21.5217745152166,-78939.17870000008
+"B. End the fee waiver, keep all 16 night stores",Every user behaves like the control arm (pays INR 25). Supported by the lift having decayed to ~0 by week 8.,27308.961662508587,1692771.0837127215,2060800.0,-368028.9162872785,-13.476488811089846,-46003.614535909815
+C. B + nights only in Bengaluru and Mumbai,Exit nights in Gurugram and Hyderabad; no demand transfers.,17772.87051570602,1099744.457804839,1030400.0,69344.4578048389,3.9017027521558023,8668.057225604862
+D. B + Gurugram/Hyderabad cut from 4 to 2 night stores (100% of demand kept),Untested: assumes the remaining 2 stores can serve the city within the 15-minute promise.,27308.961662508587,1692771.0837127215,1545600.0,147171.08371272148,5.38911312453036,18396.385464090185
+D. B + Gurugram/Hyderabad cut from 4 to 2 night stores (80% of demand kept),Untested: assumes the remaining 2 stores can serve the city within the 15-minute promise.,25401.743433148076,1574165.758531145,1545600.0,28565.758531145053,1.1245589739272812,3570.7198163931316

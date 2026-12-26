@@ -1,0 +1,11 @@
+[theme]
+base = "light"
+primaryColor = "#257de0"
+
+[browser]
+gatherUsageStats = false
+
+[server]
+# headless skips Streamlit's first-run "enter your email" prompt, which would
+# otherwise block the terminal on a fresh machine. run.py opens the browser.
+headless = true

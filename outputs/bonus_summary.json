@@ -1,0 +1,30 @@
+{
+  "night_users": {
+    "naive_gap_per_week": 0.00022670485344516988,
+    "naive_p": 0.9602110190431956,
+    "pre_launch_gap_per_week": 0.006852406279078682,
+    "pre_launch_p": 0.13017930176960812,
+    "did_per_week": -0.00662570142563349,
+    "did_ci_low": -0.014258651908460204,
+    "did_ci_high": 0.0010072490571932232,
+    "did_p": 0.08889780166648435,
+    "itt_day_orders_8wk": 0.03262988520956345,
+    "itt_day_ci_low": -0.025976934204082834,
+    "itt_day_ci_high": 0.09123670462320974,
+    "itt_night_orders_8wk": 0.0965766746539306,
+    "iv_day_orders_per_extra_night_order": 0.33786507276718947,
+    "iv_ci_low": -0.2689773104858668,
+    "iv_ci_high": 0.9447074560202459,
+    "night_users": 8968,
+    "day_only_users": 33032
+  },
+  "forecast": {
+    "best_model": "mean_last_14d",
+    "params": {},
+    "history_days": 56,
+    "forecast_total_28d": 14210.0,
+    "last_28d_actual": 14280.0,
+    "forecast_start": "2026-11-23",
+    "forecast_end": "2026-12-20"
+  }
+}
