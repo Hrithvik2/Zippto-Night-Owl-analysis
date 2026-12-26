@@ -7,3 +7,5 @@ data/raw/
 reports/*.html
 .claude/
 zippto-night-owl.zip
+GUIDE.md
+GUIDE.pdf
