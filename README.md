@@ -13,7 +13,7 @@ Zippto launched midnight-to-4 AM delivery in 4 cities 8 weeks ago and waived the
 | M2 Unit economics | [report §2](reports/report.md#2-unit-economics-m2), [src/unit_economics.py](src/unit_economics.py) |
 | M3 The 12 questions, with queries | [reports/answers.md](reports/answers.md), [sql/03_answers.sql](sql/03_answers.sql) |
 | M4 Experiment readout | [report §3](reports/report.md#3-experiment-readout-m4), [src/experiment.py](src/experiment.py) |
-| M5 Dashboard (Streamlit) | [app/dashboard.py](app/dashboard.py). Live link: _add after deploying, see below_ |
+| M5 Dashboard (Streamlit) | [app/dashboard.py](app/dashboard.py). [Live link](https://zippto-night-owl-analysis-9ivvsfbrsditb4rsbvpuz9.streamlit.app/) |
 | M6 CFO memo (1 page) | [reports/cfo_memo.md](reports/cfo_memo.md) (page 1 of the PDF) |
 | M7 AI judgment | [report §5](reports/report.md#5-ai-judgment-m7) |
 | Bonus: night users in the day, 4-week forecast, ask-the-data | [report §4](reports/report.md#4-bonus), [src/bonus.py](src/bonus.py), dashboard tabs "Forecast" and "Ask the data" |
